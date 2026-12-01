@@ -91,8 +91,8 @@ if (!$isHome && empty($page['noindex'])) {
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <?php /* Fonty ładowane bez blokowania renderowania (z fallbackiem dla braku JS) */ ?>
-    <link rel="preload" as="style" href="https://fonts.googleapis.com/css?family=Lora|Source+Sans+Pro&subset=latin,latin-ext&display=swap" onload="this.onload=null;this.rel='stylesheet'">
-    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Lora|Source+Sans+Pro&subset=latin,latin-ext&display=swap"></noscript>
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css?family=Lora:400,400i,700,700i|Source+Sans+Pro&subset=latin,latin-ext&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Lora:400,400i,700,700i|Source+Sans+Pro&subset=latin,latin-ext&display=swap"></noscript>
     <link rel="stylesheet" type="text/css" href="<?= e($assetBase) ?>css/bootstrap.css?v=<?= ASSET_VERSION ?>">
     <link rel="stylesheet" type="text/css" href="<?= e($assetBase) ?>css/style.css?v=<?= ASSET_VERSION ?>">
     <meta name="description" content="<?= e($page['description']) ?>">

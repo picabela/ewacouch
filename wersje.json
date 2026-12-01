@@ -1,7 +1,13 @@
 {
     "_opis": "Rejestr wersji strony. 'aktualna' to numer wersji na gałęzi main. Każdy wpis mapuje numer wersji na commit w repozytorium, żeby dało się wrócić dokładnie do danego stanu (git reset --hard <commit> na gałęzi main). Panel update.php pokazuje 'aktualna' oraz numer wersji przy każdej kopii zapasowej.",
-    "aktualna": "2.11",
+    "aktualna": "2.12",
     "wersje": [
+        {
+            "nr": "2.12",
+            "commit": "PENDING",
+            "data": "2026-12-01",
+            "opis": "Czcionka Lora ladowana takze w wersji pogrubionej i kursywie (pogrubienia widoczne na calej stronie)"
+        },
         {
             "nr": "2.11",
             "commit": "125569b",
