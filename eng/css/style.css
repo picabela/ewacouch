@@ -1877,3 +1877,7 @@ dl.polityka-dl {
 @media (max-width: 410px) {
 	.polityka { margin: 10px 20px 40px 0; }
 }
+
+/* --- Logo narzedzi diagnostycznych (Extended Disc, MTQPlus) --- */
+img.logo-disc { width: 180px; height: auto; }
+img.logo-mtq { width: 150px; height: auto; }

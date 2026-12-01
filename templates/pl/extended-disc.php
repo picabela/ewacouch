@@ -7,7 +7,7 @@
 
                                       <p class="tresc">
 
-                                      <img src="<?= e($assetBase) ?>images/logo.jpg" alt="Extended Disc" width="239" height="134" decoding="async"><br><bR>
+                                      <img src="<?= e($assetBase) ?>images/logo.jpg" class="logo-narzedzia logo-disc" alt="Extended Disc" width="239" height="134" decoding="async"><br><bR>
                                        <strong>W pracy z moimi klientami wykorzystuję test Extended Disc®</strong><bR><br>
 
       Extended Disc to narzędzie dedykowane rozwojowi osobistemu. Dostarcza ono respondentowi informacji o jego preferowanych sposobach zachowania, tak zwanych stylach zachowań, co pozwala mu lepiej rozumieć sposoby własnego działania, podejmować lepsze decyzje i wpływać na efektywność w pracy.<br>
