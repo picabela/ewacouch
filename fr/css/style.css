@@ -1892,3 +1892,22 @@ dl.polityka-dl {
 /* --- Logo narzedzi diagnostycznych (Extended Disc, MTQPlus) --- */
 img.logo-disc { width: 180px; height: auto; }
 img.logo-mtq { width: 150px; height: auto; }
+
+/* --- Badania psychometryczne: naglowki tylko pogrubione, zwarte odstepy --- */
+.badania h2.badania-h, .badania h3.badania-h {
+	font-family: 'Lora', Times; font-size: 15px; font-weight: 700; line-height: 1.7;
+	color: #000; text-align: left; margin: 22px 70px 6px 60px; padding: 0; border: 0;
+}
+.badania h3.badania-h { margin-top: 14px; }
+.badania .logo-mtq { display: block; margin: 0 0 6px 60px; }
+.badania p.tresc { margin-bottom: 8px; }
+.desc2 .badania ul { padding: 2px 0 8px; line-height: 1.7; }
+.desc2 .badania li { margin-bottom: 4px; }
+.badania .badania-zapr { margin-top: 26px; }
+@media (max-width: 991px) {
+	.badania h2.badania-h, .badania h3.badania-h { margin-left: 20px; margin-right: 30px; }
+	.badania .logo-mtq { margin-left: 20px; }
+}
+@media (max-width: 410px) {
+	.badania h2.badania-h, .badania h3.badania-h, .badania .logo-mtq { margin-left: 0; }
+}

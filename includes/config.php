@@ -69,7 +69,7 @@ define('GTM_ID', 'GTM-TMX8NZXM');
  * Wymusza na przeglądarkach pobranie świeżych plików zamiast starych z pamięci
  * podręcznej. Zwiększ tę liczbę po KAŻDEJ zmianie w plikach CSS lub JS.
  */
-define('ASSET_VERSION', '12');
+define('ASSET_VERSION', '13');
 
 /* Dane kontaktowe / firmowe (kontakt, stopka, dane strukturalne) */
 $contact = array(
@@ -107,7 +107,7 @@ $languages = array(
             array('doradztwo-zawodowe', 'doradztwo zawodowe', 'doradztwo zawodowe Kraków'),
             array('life-coaching',      'life coaching',      'life coaching coaching Kraków'),
             array('extended-disc',      'Extended Disc',      'Extended Disc'),
-            array('badania-psychometryczne', 'Badania psychometryczne', 'kwestionariusz odporności psychicznej MTQPlus Kraków'),
+            array('badania-psychometryczne', 'badania psychometryczne', 'kwestionariusz odporności psychicznej MTQPlus Kraków'),
             array('referencje',         'referencje',         'coaching Kraków'),
             array('kontakt',            'kontakt',            'lepsza jakość życia Kraków'),
             array('faq',                'FAQ',                'awans na lidera, rozwój menedżera'),

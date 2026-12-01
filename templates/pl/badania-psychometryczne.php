@@ -5,36 +5,46 @@
                                         <div class="odnosnik"> <a class="kont" href="<?= e(page_url($lang, 'kontakt')) ?>"> umów się na sesję wstępną   <br>bezpośrednią lub on-line  <span class="pom">&#8658;</span></a> </div>
                                         <h1 class="tytul">Badania psychometryczne</h1>
 
-<p class="tresc">
-<img src="<?= e($assetBase) ?>images/cert-mtqplus.jpg" class="logo-narzedzia logo-mtq" alt="MTQPlus" width="395" height="208" decoding="async"><br><br>
-<strong>Kwestionariusz odporności psychicznej MTQPlus</strong><br><br>
-<strong>Czym jest odporność psychiczna?</strong><br>
-Odporność psychiczna jest cechą osobowości, która determinuje w pewnej części to, jak poszczególne osoby reagują w obliczu stresu, presji i wyzwań, w trudnych dla siebie sytuacjach.
-</p>
-<br>
-<p class="tresc"><strong>Na czym polega badanie MTQPlus?</strong><br>
-Badanie MTQ (Mental Toughness Questionnaire) to uznane narzędzie diagnostyczne mierzące odporność psychiczną – cechę osobowości określającą, jak reagujemy na presję, stres, wyzwania oraz zmiany. Narzędzie zostało opracowane przez zespół składający się z profesora Johna Perry’ego, profesora Petera Clougha i Douga Strycharczyka (AQR).</p>
-<br>
-<p class="tresc"><b>Badanie opiera się na modelu 4K:</b></p>
+<div class="badania">
+<img src="<?= e($assetBase) ?>images/cert-mtqplus.jpg" class="logo-narzedzia logo-mtq" alt="MTQPlus" width="395" height="208" decoding="async">
+
+<h2 class="badania-h">Kwestionariusz odporności psychicznej MTQPlus</h2>
+
+<h2 class="badania-h">Czym jest odporność psychiczna?</h2>
+<p class="tresc"><strong>Odporność psychiczna jest cechą osobowości, która determinuje w pewnej części to, jak poszczególne osoby reagują w obliczu stresu, presji i wyzwań, w trudnych dla siebie sytuacjach.</strong></p>
+
+<h2 class="badania-h">Na czym polega badanie MTQPlus?</h2>
+<p class="tresc">Badanie MTQ (Mental Toughness Questionnaire) to uznane narzędzie diagnostyczne mierzące odporność psychiczną – cechę osobowości określającą, jak reagujemy na presję, stres, wyzwania oraz zmiany. Narzędzie zostało opracowane przez zespół składający się z profesora Johna Perry’ego, profesora Petera Clougha i Douga Strycharczyka (AQR).</p>
+<p class="tresc">Badanie opiera się na modelu 4K:</p>
 <ul>
-<li><strong>Kontrola</strong> (Control) – poczucie wpływu na własne życie oraz umiejętność zarządzania emocjami,</li>
-<li><strong>Zaangażowanie</strong> (Commitment) – orientacja na cele i konsekwencja w ich realizacji,</li>
-<li><strong>Wyzwania</strong> (Challenge) – otwartość na rozwój, elastyczność i traktowanie trudności jako szansy do nauki,</li>
-<li><strong>Pewność siebie</strong> (Confidence) – wiara we własne możliwości i wiedzę oraz swoboda w relacjach z innymi.</li>
+<li>Kontrola (Control) – poczucie wpływu na własne życie oraz umiejętność zarządzania emocjami,</li>
+<li>Zaangażowanie (Commitment) – orientacja na cele i konsekwencja w ich realizacji,</li>
+<li>Wyzwania (Challenge) – otwartość na rozwój, elastyczność i traktowanie trudności jako szansy do nauki,</li>
+<li>Pewność siebie (Confidence) – wiara we własne możliwości i wiedzę oraz swoboda w relacjach z innymi.</li>
 </ul>
 <p class="tresc">Badanie ma formę kwestionariusza diagnostycznego online. Jego celem jest budowanie samoświadomości uczestników, zidentyfikowanie ich mocnych stron oraz wskazanie praktycznych sposobów zarządzania własną odpornością w trudnych sytuacjach.</p>
-<br>
-<p class="tresc"><b>Co zyskasz dzięki badaniu MTQPlus?</b></p>
+
+<h2 class="badania-h">Jak będziemy pracować?</h2>
+<p class="tresc">Jestem certyfikowanym konsultantem kwestionariusza MTQPlus.</p>
 <ul>
-<li><strong>Poznasz swoje zasoby i mocne strony</strong> – odkryjesz, co wspiera Twoją skuteczność i pomaga radzić sobie z wyzwaniami.</li>
-<li><strong>Zrozumiesz swoje reakcje</strong> – dowiesz się, jak reagujesz na stres, presję, niepewność i zmiany.</li>
-<li><strong>Odkryjesz swój potencjał</strong> – lepiej zrozumiesz, co wzmacnia Twoją pewność siebie, motywację i skuteczność w działaniu.</li>
-<li><strong>Zidentyfikujesz obszary do rozwoju</strong> – poznasz aspekty odporności psychicznej, które warto wzmacniać, aby skuteczniej realizować swoje cele.</li>
-<li><strong>Wyznaczysz kierunek dalszego rozwoju</strong> – otrzymasz wskazówki, które pomogą Ci świadomie rozwijać swój potencjał i lepiej radzić sobie z wyzwaniami zawodowymi.</li>
+<li class="strzalka">Na początku otrzymasz ode mnie link do badania MTQPlus w wersji online. Wypełnienie kwestionariusza zajmuje nie dłużej niż 20 minut.</li>
+<li class="strzalka">Następnie umówimy się na 90-minutowe spotkanie bezpośrednie lub online, podczas którego omówimy Twój poziom odporności psychicznej.</li>
 </ul>
-<br>
-<p class="tresc"><b>Gdzie znajduje zastosowanie MTQPlus?</b><br>
-MTQPlus wspiera rozwój odporności psychicznej na różnych poziomach – indywidualnym, zespołowym i organizacyjnym.</p>
+
+<h2 class="badania-h">Co zyskasz dzięki badaniu MTQPlus?</h2>
+<h3 class="badania-h">1. Poznasz swoje zasoby i mocne strony</h3>
+<p class="tresc">Odkryjesz, co wspiera Twoją skuteczność i pomaga radzić sobie z wyzwaniami.</p>
+<h3 class="badania-h">2. Zrozumiesz swoje reakcje</h3>
+<p class="tresc">Dowiesz się, jak reagujesz na stres, presję, niepewność i zmiany.</p>
+<h3 class="badania-h">3. Odkryjesz swój potencjał</h3>
+<p class="tresc">Lepiej zrozumiesz, co wzmacnia Twoją pewność siebie, motywację i skuteczność w działaniu.</p>
+<h3 class="badania-h">4. Zidentyfikujesz obszary do rozwoju</h3>
+<p class="tresc">Poznasz aspekty odporności psychicznej, które warto wzmacniać, aby skuteczniej realizować swoje cele.</p>
+<h3 class="badania-h">5. Wyznaczysz kierunek dalszego rozwoju</h3>
+<p class="tresc">Otrzymasz wskazówki, które pomogą Ci świadomie rozwijać swój potencjał i lepiej radzić sobie z wyzwaniami zawodowymi.</p>
+
+<h2 class="badania-h">Gdzie znajduje zastosowanie MTQPlus?</h2>
+<p class="tresc">MTQPlus wspiera rozwój odporności psychicznej na różnych poziomach – indywidualnym, zespołowym i organizacyjnym.</p>
 <ul>
 <li><strong>Osoby indywidualne</strong> – rozwój osobisty i zawodowy, coaching kariery, zmiana zawodowa, budowanie pewności siebie i skuteczności.</li>
 <li><strong>Liderzy i menedżerowie</strong> – radzenie sobie z presją, podejmowanie decyzji, zarządzanie zmianą i rozwój kompetencji przywódczych.</li>
@@ -43,14 +53,8 @@ MTQPlus wspiera rozwój odporności psychicznej na różnych poziomach – indyw
 </ul>
 <p class="tresc">MTQPlus pomaga lepiej zrozumieć, jak ludzie radzą sobie z wyzwaniami i świadomie rozwijać potencjał – zarówno jednostek, jak i całych zespołów.</p>
 
-<p class="tresc"><br><br><strong>Jak będziemy pracować?</strong><br>
-Jestem certyfikowanym konsultantem kwestionariusza MTQPlus.</p>
-<ul>
-<li class="strzalka">na początku otrzymasz ode mnie link do badania MTQPlus w wersji online – wypełnienie kwestionariusza zajmuje nie dłużej niż 20 minut</li>
-<li class="strzalka">następnie umówimy się na 90-minutowe spotkanie bezpośrednie lub online, podczas którego omówimy Twój poziom odporności psychicznej</li>
-</ul>
-<div class="przerwa2"></div>
-<p class="tresc"><span class="duza-niebieska"><strong>Zapraszam</strong> do współpracy zarówno osoby <strong>prywatne</strong>, jak i <strong>organizacje</strong>.</span></p>
+<p class="tresc badania-zapr"><span class="duza-niebieska"><strong>Zapraszam</strong> do współpracy zarówno osoby <strong>prywatne</strong>, jak i <strong>organizacje</strong>.</span></p>
+</div>
 <div class="przerwa"></div>
 
                                         </div>
