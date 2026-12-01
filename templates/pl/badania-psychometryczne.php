@@ -11,7 +11,7 @@
 <h2 class="badania-h">Kwestionariusz odporności psychicznej MTQPlus</h2>
 
 <h2 class="badania-h">Czym jest odporność psychiczna?</h2>
-<p class="tresc"><strong>Odporność psychiczna jest cechą osobowości, która determinuje w pewnej części to, jak poszczególne osoby reagują w obliczu stresu, presji i wyzwań, w trudnych dla siebie sytuacjach.</strong></p>
+<p class="tresc"><strong><em>Odporność psychiczna jest cechą osobowości, która determinuje w pewnej części to, jak poszczególne osoby reagują w obliczu stresu, presji i wyzwań, w trudnych dla siebie sytuacjach.</em></strong></p>
 
 <h2 class="badania-h">Na czym polega badanie MTQPlus?</h2>
 <p class="tresc">Badanie MTQ (Mental Toughness Questionnaire) to uznane narzędzie diagnostyczne mierzące odporność psychiczną – cechę osobowości określającą, jak reagujemy na presję, stres, wyzwania oraz zmiany. Narzędzie zostało opracowane przez zespół składający się z profesora Johna Perry’ego, profesora Petera Clougha i Douga Strycharczyka (AQR).</p>
@@ -21,8 +21,8 @@
 <li>Zaangażowanie (Commitment) – orientacja na cele i konsekwencja w ich realizacji,</li>
 <li>Wyzwania (Challenge) – otwartość na rozwój, elastyczność i traktowanie trudności jako szansy do nauki,</li>
 <li>Pewność siebie (Confidence) – wiara we własne możliwości i wiedzę oraz swoboda w relacjach z innymi.</li>
+<li>Badanie ma formę kwestionariusza diagnostycznego online. Jego celem jest budowanie samoświadomości uczestników, zidentyfikowanie ich mocnych stron oraz wskazanie praktycznych sposobów zarządzania własną odpornością w trudnych sytuacjach.</li>
 </ul>
-<p class="tresc">Badanie ma formę kwestionariusza diagnostycznego online. Jego celem jest budowanie samoświadomości uczestników, zidentyfikowanie ich mocnych stron oraz wskazanie praktycznych sposobów zarządzania własną odpornością w trudnych sytuacjach.</p>
 
 <h2 class="badania-h">Jak będziemy pracować?</h2>
 <p class="tresc">Jestem certyfikowanym konsultantem kwestionariusza MTQPlus.</p>
@@ -51,9 +51,9 @@
 <li><strong>Zespoły</strong> – lepsze poznanie potencjału członków zespołu, rozwijanie współpracy i wzmacnianie odporności na wyzwania.</li>
 <li><strong>Organizacje i działy HR</strong> – rozwój talentów, programy rozwojowe, zarządzanie zmianą i budowanie kultury odporności psychicznej.</li>
 </ul>
-<p class="tresc">MTQPlus pomaga lepiej zrozumieć, jak ludzie radzą sobie z wyzwaniami i świadomie rozwijać potencjał – zarówno jednostek, jak i całych zespołów.</p>
+<p class="tresc"><em>MTQPlus pomaga lepiej zrozumieć, jak ludzie radzą sobie z wyzwaniami i świadomie rozwijać potencjał – zarówno jednostek, jak i całych zespołów.</em></p>
 
-<p class="tresc badania-zapr"><span class="duza-niebieska"><strong>Zapraszam</strong> do współpracy zarówno osoby <strong>prywatne</strong>, jak i <strong>organizacje</strong>.</span></p>
+<p class="tresc">Zapraszam do <em>współpracy zarówno osoby prywatne, jak i organizacje.</em></p>
 </div>
 <div class="przerwa"></div>
 
