@@ -3,7 +3,7 @@
 
                                               <div class="desc2">
                                         <div class="odnosnik"> <a class="kont" href="<?= e(page_url($lang, 'kontakt')) ?>"> umów się na sesję wstępną   <br>bezpośrednią lub on-line  <span class="pom">&#8658;</span></a> </div>
-                                        <h1 class="tytul">Badania psychometryczne</h1>
+                                        <h1 class="tytul">MTQ Plus</h1>
 
 <div class="badania">
 <img src="<?= e($assetBase) ?>images/cert-mtqplus.jpg" class="logo-narzedzia logo-mtq" alt="MTQPlus" width="395" height="208" decoding="async">
