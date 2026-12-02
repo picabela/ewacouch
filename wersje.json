@@ -1,7 +1,13 @@
 {
     "_opis": "Rejestr wersji strony. 'aktualna' to numer wersji na gałęzi main. Każdy wpis mapuje numer wersji na commit w repozytorium, żeby dało się wrócić dokładnie do danego stanu (git reset --hard <commit> na gałęzi main). Panel update.php pokazuje 'aktualna' oraz numer wersji przy każdej kopii zapasowej.",
-    "aktualna": "2.13",
+    "aktualna": "2.14",
     "wersje": [
+        {
+            "nr": "2.14",
+            "commit": "PENDING",
+            "data": "2026-12-02",
+            "opis": "Naglowki H1: 'Extended Disc® - badanie psychometryczne' i 'MTQ Plus - badanie psychometryczne'"
+        },
         {
             "nr": "2.13",
             "commit": "4b5bbf3",
