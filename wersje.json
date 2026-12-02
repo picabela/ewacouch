@@ -4,7 +4,7 @@
     "wersje": [
         {
             "nr": "2.13",
-            "commit": "PENDING",
+            "commit": "4b5bbf3",
             "data": "2026-12-02",
             "opis": "Podstrona 'Badania psychometryczne' przemianowana na 'MTQ Plus' (menu, H1, title); nowy adres /mtq-plus, stary przekierowuje 301"
         },
